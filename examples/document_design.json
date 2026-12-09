@@ -1,0 +1,243 @@
+{
+  "schema": "rac-design-input-1",
+  "scope": {
+    "system": "example-document-interface",
+    "revision": "1",
+    "policy_revision": "1",
+    "observation_schema": "1",
+    "domain": "six synthetic declared cases"
+  },
+  "current": [
+    "method"
+  ],
+  "problem": {
+    "costs": {
+      "method": 1,
+      "action": 1,
+      "visibility": 4,
+      "object": 2
+    },
+    "obligations": [
+      {
+        "name": "policy",
+        "phase": "pre_action",
+        "available": [
+          "method",
+          "action",
+          "visibility"
+        ],
+        "targets": [
+          "decision"
+        ],
+        "cases": [
+          {
+            "id": "read:doc-a",
+            "fields": {
+              "method": "POST",
+              "action": "read",
+              "visibility": "public",
+              "object": "doc-a"
+            },
+            "targets": {
+              "decision": "ALLOW",
+              "binding": [
+                "read",
+                "doc-a"
+              ]
+            }
+          },
+          {
+            "id": "read:doc-b",
+            "fields": {
+              "method": "POST",
+              "action": "read",
+              "visibility": "public",
+              "object": "doc-b"
+            },
+            "targets": {
+              "decision": "ALLOW",
+              "binding": [
+                "read",
+                "doc-b"
+              ]
+            }
+          },
+          {
+            "id": "read:doc-c",
+            "fields": {
+              "method": "POST",
+              "action": "read",
+              "visibility": "private",
+              "object": "doc-c"
+            },
+            "targets": {
+              "decision": "ALLOW",
+              "binding": [
+                "read",
+                "doc-c"
+              ]
+            }
+          },
+          {
+            "id": "delete:doc-a",
+            "fields": {
+              "method": "POST",
+              "action": "delete",
+              "visibility": "public",
+              "object": "doc-a"
+            },
+            "targets": {
+              "decision": "ALLOW",
+              "binding": [
+                "delete",
+                "doc-a"
+              ]
+            }
+          },
+          {
+            "id": "delete:doc-b",
+            "fields": {
+              "method": "POST",
+              "action": "delete",
+              "visibility": "public",
+              "object": "doc-b"
+            },
+            "targets": {
+              "decision": "ALLOW",
+              "binding": [
+                "delete",
+                "doc-b"
+              ]
+            }
+          },
+          {
+            "id": "delete:doc-c",
+            "fields": {
+              "method": "POST",
+              "action": "delete",
+              "visibility": "private",
+              "object": "doc-c"
+            },
+            "targets": {
+              "decision": "DENY",
+              "binding": [
+                "delete",
+                "doc-c"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "binding",
+        "phase": "retrospective",
+        "available": [
+          "method",
+          "action",
+          "object"
+        ],
+        "targets": [
+          "binding"
+        ],
+        "cases": [
+          {
+            "id": "read:doc-a",
+            "fields": {
+              "method": "POST",
+              "action": "read",
+              "visibility": "public",
+              "object": "doc-a"
+            },
+            "targets": {
+              "decision": "ALLOW",
+              "binding": [
+                "read",
+                "doc-a"
+              ]
+            }
+          },
+          {
+            "id": "read:doc-b",
+            "fields": {
+              "method": "POST",
+              "action": "read",
+              "visibility": "public",
+              "object": "doc-b"
+            },
+            "targets": {
+              "decision": "ALLOW",
+              "binding": [
+                "read",
+                "doc-b"
+              ]
+            }
+          },
+          {
+            "id": "read:doc-c",
+            "fields": {
+              "method": "POST",
+              "action": "read",
+              "visibility": "private",
+              "object": "doc-c"
+            },
+            "targets": {
+              "decision": "ALLOW",
+              "binding": [
+                "read",
+                "doc-c"
+              ]
+            }
+          },
+          {
+            "id": "delete:doc-a",
+            "fields": {
+              "method": "POST",
+              "action": "delete",
+              "visibility": "public",
+              "object": "doc-a"
+            },
+            "targets": {
+              "decision": "ALLOW",
+              "binding": [
+                "delete",
+                "doc-a"
+              ]
+            }
+          },
+          {
+            "id": "delete:doc-b",
+            "fields": {
+              "method": "POST",
+              "action": "delete",
+              "visibility": "public",
+              "object": "doc-b"
+            },
+            "targets": {
+              "decision": "ALLOW",
+              "binding": [
+                "delete",
+                "doc-b"
+              ]
+            }
+          },
+          {
+            "id": "delete:doc-c",
+            "fields": {
+              "method": "POST",
+              "action": "delete",
+              "visibility": "private",
+              "object": "doc-c"
+            },
+            "targets": {
+              "decision": "DENY",
+              "binding": [
+                "delete",
+                "doc-c"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

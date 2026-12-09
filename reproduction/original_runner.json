@@ -1,0 +1,20 @@
+{
+  "repository": "https://github.com/risu-research/stc-exec-2609",
+  "commit": "bf5d373833dcff4e3be0c35fd992b90993d50d0b",
+  "files": {
+    ".github/workflows/g6.yml": "d624da0f636469a92c5397a85edb501fb1f4eaec",
+    "config/g5_lock.json": "a29dc86ba256432e5a5ff78dc32d7cd883053e4c",
+    "config/g6_lock.json": "172efacb272c8173a1aca214cd3d9a9f15b187a8",
+    "runner/g5.py": "bc4995f2c4aa05fa078c3ecbb0209e79e4b8971c",
+    "runner/g5_audit.py": "e0bce8241b8c05be0b1baec8f9d02ef55d80a1c4",
+    "runner/g5_binding_audit.py": "b74d1ed724ad9ea31ee1bb7a9a128b4d5b8c194c",
+    "runner/g6.py": "5ce12bae09ed20bada9ff1bcfc449634942af458",
+    "runner/g6_replay.py": "4aa38521788122e48491ed00412a99487443916a",
+    "runner/g6_conformance_audit.py": "ebadea55aab6bcd8a5abe96af92403ca37e5468c",
+    "runner/rac.py": "ea54473908508eea136de613df08f2ba4c52b893",
+    "runner/rac_runtime.py": "83c832e9d5eba8c00fee25f4180861a094ce981f",
+    "tests/test_g5.py": "f98437ac9fce5cf594e92a48245da82e40008567",
+    "tests/test_g6.py": "bcca2a829806b7bf0ff0a494cceb95a8d23acbd4"
+  },
+  "scope": "Public runner entry-point blob identifiers at the pinned commit. The upstream corpus and original runtime are not rerun by this manifest. It is not an exhaustive dependency lock."
+}

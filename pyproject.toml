@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "rac-conformance"
+version = "1.0.0"
+description = "Finite-domain policy sufficiency, revision and conformance evidence analysis"
+requires-python = ">=3.10"
+readme = "README.md"
+dependencies = []
+license = "MIT"
+license-files = ["LICENSE"]
+
+[project.optional-dependencies]
+replay = ["cryptography>=41"]
+[project.scripts]
+rac-conformance = "rac_conformance.__main__:main"
+[tool.setuptools]
+packages = ["rac_conformance"]
