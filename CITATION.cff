@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this version and the related paper where appropriate."
+title: "RAC Conformance: Policy Sufficiency and Execution Evidence Analysis for Agent Interfaces"
+type: software
+license: MIT
+version: 1.0.0
+repository-code: "https://github.com/risu-research/rac"
+authors:
+  - family-names: Lee
+    given-names: Moon Hwan
+    affiliation: RISU Institute
+references:
+  - type: conference-paper
+    title: "When One Tool Means Many Actions: A Conformance Criterion for Policy-Preserving Agent Interfaces"
+    authors:
+      - family-names: Lee
+        given-names: Moon Hwan
+    doi: 10.1007/978-3-032-47240-3_10
